@@ -19,7 +19,7 @@ author: "Shubham Gupta"
 draft: false
 
 seo:
-  canonical: "https://yourdomain.com/blog/best-ai-tools-2026"
+  canonical: "https://blogs.subhamgupta.com.np/blog/best-ai-tools-2026"
   keywords:
     - best AI tools 2026
     - Claude vs ChatGPT

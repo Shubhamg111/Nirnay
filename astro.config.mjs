@@ -5,7 +5,7 @@ import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
-  site: "https://nirnayblogs.vercel.app",
+  site: "https://blogs.subhamgupta.com.np",
   integrations: [
     react(),
     tailwind(),
